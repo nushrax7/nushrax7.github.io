@@ -1,15 +1,141 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Media Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Through My Lens</title>
+
+    <style>
+        body {
+            background-color: #f5efe5;
+            color: #49362b;
+            font-family: Georgia, serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        nav {
+            padding: 25px;
+            border-bottom: 1px solid #cbb9a5;
+        }
+
+        nav a {
+            color: #624c3c;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        header {
+            padding: 90px 20px 60px;
+        }
+
+        h1 {
+            font-size: clamp(40px, 8vw, 75px);
+            font-weight: normal;
+            font-style: italic;
+            margin: 20px 0;
+        }
+
+        h2 {
+            font-weight: normal;
+            font-size: 22px;
+        }
+
+        p {
+            line-height: 1.8;
+        }
+
+        .subtitle {
+            letter-spacing: 3px;
+            font-size: 13px;
+            color: #8b7059;
+        }
+
+        .intro {
+            max-width: 600px;
+            margin: 30px auto;
+            font-size: 18px;
+        }
+
+        .assignments {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #e6d9c9;
+            padding: 40px;
+            width: 260px;
+            border-radius: 5px;
+        }
+
+        .card a {
+            color: #49362b;
+            text-decoration: none;
+            border-bottom: 1px solid #49362b;
+        }
+
+        .card a:hover {
+            color: #a08065;
+        }
+
+        footer {
+            margin-top: 80px;
+            padding: 25px;
+            border-top: 1px solid #cbb9a5;
+            color: #8b7059;
+            font-size: 13px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Welcome to My Portfolio</h1>
-    <h2>Visual Communication and Interactive Design</h2>
 
-    <p>Welcome to my creative portfolio! This website showcases my projects, photography, and reading reflections for my Media course at Hunter College.</p>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="readings.html">Readings</a>
+    </nav>
 
-    <h2>My Assignments</h2>
-    <a href="readings.html">Reading Reflections</a>
+    <header>
+        <p class="subtitle">HUNTER COLLEGE · FALL 2026</p>
+
+        <h1>Through My Lens</h1>
+
+        <h2>Visual Communication & Interactive Design</h2>
+
+        <p class="intro">
+            A space to explore creativity, capture everyday
+            beauty, and share my journey through visual
+            storytelling. This portfolio is a collection of
+            my ideas, creative projects, and reflections
+            throughout the semester.
+        </p>
+    </header>
+
+    <section class="assignments" id="projects">
+
+        <div class="card">
+            <h2>Creative Projects</h2>
+            <p>Exploring photography, design, and visual storytelling.</p>
+            <p>Coming soon</p>
+        </div>
+
+        <div class="card">
+            <h2>Reading Reflections</h2>
+            <p>A collection of my thoughts, interpretations, and perspectives.</p>
+            <a href="readings.html">Explore my reflections</a>
+        </div>
+
+    </section>
+
+    <footer>
+        A Creative Journey · 2026
+    </footer>
+
 </body>
 </html>
